@@ -1,7 +1,7 @@
 # 候鳥基地看板
 
 > 這是候鳥基地看板的狀態快照，供專案團隊成員查看管理進度。
-> 最後更新：2026-12-12（Asia/Taipei）
+> 最後更新：2026-12-13（Asia/Taipei）
 > 維護：阿里(ale)，依 Deng 的計劃更新；正式看板在 Deng 的 Muse 裡，此頁為同步快照。
 
 ## 進行中
@@ -22,7 +22,20 @@
 
 工作方式：先計劃、後開發。阿里必須等 Deng 的計劃才能安排 agy 開發，不自行搶先 coding。
 
-目前狀態（2026-12-12 晚）：這幾天主要在建立開發環境；DB 選型已深度探索（建議 Cloudflare Workers + Hyperdrive + Neon PostgreSQL 新加坡），待 Deng 確認；xCRM MVP 註冊模組已建好；候鳥基地規格與計劃待 Deng 提供；GitHub 已授權，下一步由 Deng 選定阿里可存取的 repo，選好後即可把這份看板快照放上去；兩位成員的 GitHub 帳號與加入方式待 Deng 協調補上。
+目前狀態（2026-12-12 晚）：這幾天主要在建立開發環境；DB 選型已深度探索（建議 Cloudflare Workers + Hyperdrive + Neon PostgreSQL 新加坡），待 Deng 確認；xCRM MVP 註冊模組已建好；候鳥基地規格與計劃待 Deng 提供；看板快照與團隊簡介已推到 GitHub repo alepapa38/Social-Graph，依 Deng 指示在建構環境階段暫時設為公開，讓 Francis Chang 與高老師先逐步理解，之後再邀請加入協作，有更多私密資料後再改為私有；兩位成員的 GitHub 帳號尚未提供，尚未邀請。
+
+### 思路對齊：搭建環境 + 組建團隊
+- 分類：docs｜優先級：high
+
+2026-12-13 Deng 與阿里對齊思路（完整版見 repo 內「思路對齊-搭建環境與組建團隊.md」）
+
+1. WA 群組是人類討論空間；阿里不能加入或直接讀取 WA 群組，討論由 Deng 轉貼/匯出，阿里整理到 GDoc，放到看板，看板掛 GitHub 給團隊看進度+內容。
+2. GitHub（alepapa38/Social-Graph）是人機協作共用空間：文件、代碼、看板匯集地。GDoc 放討論整理與草案，定版同步 GitHub，避免版本漂移。
+3. 阿里協助 PM（FDE）Deng 完成候鳥基地落地：定規格、技術整合、CI/CD、測試驗收、看板管理、審查成果。
+4. 實際 coding 由 agy 負責；先計劃後開發，阿里等 Deng 計劃才能安排 agy，省 token、省錢免費優先。
+5. 團隊：Deng（PM/FDE）、Francis Chang（xCRM 工程師）、高老師（KG 教授）、阿里（AI 總指揮）、agy（開發執行）。
+6. Social-Graph 目前暫時公開供兩位夥伴逐步理解，之後邀請加入協作、私密資料增加後改私有；公開期間不放密鑰/個資。
+7. 待決：DB 選型（建議 Workers+Hyperdrive+Neon 新加坡）、Cloudflare 連接、兩位夥伴 GitHub 帳號。
 
 ## 待辦
 
@@ -30,8 +43,8 @@
 
 ## 待確認
 
-- 看板分享方式：私人 GitHub repo（阿里建議，僅受邀成員可看）或公開網頁，待 Deng 拍板；拍板前不公開、不邀請。
-- Francis Chang 與高老師的 GitHub 帳號，待 Deng 提供後才能邀請進私人 repo。
+- 看板分享方式：已拍板，GitHub repo alepapa38/Social-Graph 暫時公開供兩位夥伴逐步理解；之後有更多私密資料再改為私有。
+- Francis Chang 與高老師的 GitHub 帳號，待 Deng 提供後再邀請加入協作。
 - DB 選型：Cloudflare Workers + Hyperdrive + Neon PostgreSQL（新加坡）為建議方案，待 Deng 確認，尚未建立任何帳號或資料庫。
 - 候鳥基地專案計劃與規格，待 Deng 提供；計劃確定後阿里才安排 agy 開發。
 
