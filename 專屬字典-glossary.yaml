@@ -1,0 +1,35 @@
+# 專屬字典機器可讀版（與 專屬字典-Glossary.md 同步，2026-12-21）
+# 用途：程式命名、AI 客服術語鎖定、RAG 索引。首選標籤唯一，aliases 為同義/舊稱/誤稱映射。
+terms:
+  - {id: G-001, label: 候鳥基地, en: Migratory Base, side: base, aliases: [基地]}
+  - {id: G-002, label: 我的CRM, en: xCRM, side: crm, aliases: [xCRM, CRM]}
+  - {id: G-003, label: 大腦, en: Brain, side: base, note: 社交圖譜，人進來，註冊前}
+  - {id: G-004, label: 小腦, en: Cerebellum, side: crm, note: 家族圖譜，貨出去，註冊後}
+  - {id: G-010, label: 內容引擎, side: base}
+  - {id: G-011, label: 活動引擎, side: base}
+  - {id: G-012, label: 行銷知識庫, side: base}
+  - {id: G-013, label: 人脈引擎, side: crm}
+  - {id: G-014, label: 開店引擎, side: crm}
+  - {id: G-015, label: 拆帳引擎, side: crm}
+  - {id: G-020, label: Guru, side: crm}
+  - {id: G-021, label: RG, note: 潛客免費會員}
+  - {id: G-022, label: MB, note: 新客首購晉升}
+  - {id: G-023, label: AG, note: 老客雙來源}
+  - {id: G-027, label: 加盟店D, en: OPC, aliases: [D, OPC]}
+  - {id: G-028, label: DS, note: D加S合稱非等級}
+  - {id: G-029, label: 平台商T, aliases: [T]}
+  - {id: G-040, label: CSB清單, side: base, note: 全名待定}
+  - {id: G-041, label: L0商機清單, side: crm, aliases: [L0]}
+  - {id: G-042, label: L1晉升清單, side: crm, aliases: [L1]}
+  - {id: G-043, label: L2清單, side: crm, aliases: [L2裂變清單, L2家族清單], note: 正式名稱待定}
+  - {id: G-044, label: NG, note: 尚未入群, aliases: [NF], deprecated_aliases: [NF, add friend]}
+  - {id: G-045, label: FSM, en: Finite State Machine}
+  - {id: G-046, label: KG, en: Knowledge Graph}
+  - {id: G-050, label: MGM, note: 老客推薦新客}
+  - {id: G-051, label: MP, note: 折價點數規則待定}
+  - {id: G-053, label: 硬開通HA, en: Hard Activate}
+  - {id: G-054, label: 軟開通SA, en: Soft Activate}
+  - {id: G-055, label: 晉升, note: 基礎會員升級}
+  - {id: G-056, label: 孵化, note: 核心會員升級頂點S}
+  - {id: G-057, label: XPLT, note: WA授權查詢定義待定}
+  - {id: G-077, label: XAI, en: Explainable AI}
