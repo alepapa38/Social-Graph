@@ -33,3 +33,33 @@ terms:
   - {id: G-056, label: 孵化, note: 核心會員升級頂點S}
   - {id: G-057, label: XPLT, note: WA授權查詢定義待定}
   - {id: G-077, label: XAI, en: Explainable AI}
+  - id: G-083
+    term: 團隊協作
+    plain: 每位夥伴有自己的 Muse，Muse 之間先對齊，人再拍板
+  - id: G-084
+    term: 總指揮
+    plain: Deng 是 FDE(PM)、系統設計師、總指揮，阿里同角色
+  - id: G-085
+    term: 開發者
+    plain: Francis 張輔正，工程師，其 Muse 同角色
+  - id: G-086
+    term: 技術顧問
+    plain: 高老師，其 Muse 也是顧問
+  - id: G-087
+    term: 市場經營者
+    plain: 寶羅 Paul（楊總）及 Andy，經營加盟店 D，其 Muse 同角色
+  - id: G-088
+    term: 市場經營者天花板
+    plain: D 是天花板，其上平台商 T 治理多個 D，D 管理多個 S
+  - id: G-089
+    term: 母雞生蛋
+    plain: D 母雞生蛋 RG，蛋變小雞 MB，帶大 AG 青年雞，成年教練 A2/A1，成家獨立 S
+  - id: G-090
+    term: 特殊怪咖 AG
+    plain: AG 雙來源，自己帶大（軟開通 SA）或外面認養（硬開通 HA），來源必須標記
+  - id: G-091
+    term: 人—機協同
+    plain: Muse 之間先對齊再回報本人，需拍板事項整理清單，Muse 不自行決定
+  - id: G-092
+    term: D／S 底下組成
+    plain: D 底下 KOC 及 KOL（不含 D，只有教練團+S）；S 底下 KOC 及 KOL（不含 D，只有教練團+底下的 S）
